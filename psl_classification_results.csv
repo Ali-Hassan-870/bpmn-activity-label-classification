@@ -1,21 +1,21 @@
 Element ID,Element Type,Label,Classification,Confidence,POS Sequence,Expected Pattern,Is Correct,Reasoning
-Id_c0ed47cf-f5a0-4068-ac39-3cbdeae1f8fa,Task,Visit website/app,Action-Noun,High,VERB-NOUN-SYM-NOUN,Action-Noun (Verb-Noun),✓,Starts with verb 'Visit' followed by noun 'website'
-Id_390fa8e0-b08e-46a4-8b31-1fd0fe36b08b,Task,Login,Others,Low,NOUN,Action-Noun (Verb-Noun),✗,Single noun: 'Login'
-Id_3939f7c7-7fa8-4c36-98b5-16f1d51a129d,Task,Signup,Action-Noun,Low,VERB,Action-Noun (Verb-Noun),✓,Single verb: 'Signup' (implicit object)
-Id_660a37a4-f1cb-4b44-b3b9-532fdaa215a7,Task,Search for match,Others,Low,VERB-ADP-NOUN,Action-Noun (Verb-Noun),✗,Unrecognized pattern: VERB-ADP-NOUN
-Id_51fad21f-c3ed-4ef7-983f-4822b4821735,Task,Display available matches and seating categories,Others,Low,VERB-ADJ-NOUN-CCONJ-VERB-NOUN,Action-Noun (Verb-Noun),✗,Unrecognized pattern: VERB-ADJ-NOUN
-Id_76fdba41-73b5-4dfc-b7c0-0a13739d1759,Task,Select match and seat category,Others,Medium,ADJ-NOUN-CCONJ-NOUN-NOUN,Action-Noun (Verb-Noun),✗,Adjective 'Select' followed by noun 'match'
-Id_d67b7073-8559-4b22-ac64-e28dd52d20b1,Task,Specify number of tickets,Action-Noun,High,VERB-NOUN-ADP-NOUN,Action-Noun (Verb-Noun),✓,Starts with verb 'Specify' followed by noun 'number'
-Id_3fe66f77-bc5c-4182-80c1-322349f0ab3e,Task,Validate ticket quantity and purchase limits,Others,Medium,ADJ-NOUN-NOUN-CCONJ-NOUN-NOUN,Action-Noun (Verb-Noun),✗,Adjective 'Validate' followed by noun 'ticket'
-Id_197e1ac3-39d0-424d-a229-942470a5000b,Task,Request quantity adjustment,Others,Medium,NOUN-NOUN-NOUN,Action-Noun (Verb-Noun),✗,Two nouns detected: 'Request' and 'quantity'
-Id_9f2d0e5c-495e-4036-a3d3-5cefa6988001,Task,Choose payment method,Action-Noun,High,VERB-NOUN-NOUN,Action-Noun (Verb-Noun),✓,Starts with verb 'Choose' followed by noun 'payment'
-Id_000c94d8-bdbc-40d8-ab03-9f5001fd2ec3,Task,Initiate Payment,Others,Low,PROPN-PROPN,Action-Noun (Verb-Noun),✗,Unrecognized pattern: PROPN-PROPN
-Id_effa8116-87df-4719-833a-fe27c074ce9e,Task,Process payment via payment gateway,Others,Medium,NOUN-NOUN-ADP-NOUN-NOUN,Action-Noun (Verb-Noun),✗,Two nouns detected: 'Process' and 'payment'
-Id_86ede1ff-1896-4b60-b35f-f10f98333435,Task,Notify payment failure and allow retry,Action-Noun,High,VERB-NOUN-NOUN-CCONJ-VERB-NOUN,Action-Noun (Verb-Noun),✓,Starts with verb 'Notify' followed by noun 'payment'
-Id_47c1872e-be67-4b26-b9b9-707debd55ee0,Task,Confirm booking,Action-Noun,High,VERB-NOUN,Action-Noun (Verb-Noun),✓,Starts with verb 'Confirm' followed by noun 'booking'
-Id_00f4b30d-ebb6-4210-8619-8da86ab535b7,Task,generate e-ticket,Action-Noun,High,VERB-NOUN-NOUN-NOUN,Action-Noun (Verb-Noun),✓,Starts with verb 'generate' followed by noun 'e'
-Id_6c38e808-dafe-467c-afe8-3212c325a73d,Task,Send confirmation via email/SMS,Action-Noun,High,VERB-NOUN-ADP-NOUN-SYM-PROPN,Action-Noun (Verb-Noun),✓,Starts with verb 'Send' followed by noun 'confirmation'
-Id_2dcc41a3-d37a-45c9-83b7-5932d33b959d,Task,Download/view e-ticket,Others,Low,PROPN-SYM-NOUN-NOUN-NOUN-NOUN,Action-Noun (Verb-Noun),✗,Unrecognized pattern: PROPN-SYM-NOUN
-Id_f6b0c334-d2f5-4e6a-a8f0-c77a6a99e306,Task,Prompt to choose another option,Others,Low,ADJ-PART-VERB-DET-NOUN,Action-Noun (Verb-Noun),✗,Unrecognized pattern: ADJ-PART-VERB
-Id_5dc6f247-392f-486c-8756-d9e7c7c736df,Start Event,Customer wants to book ticket,Noun-Action,High,NOUN-VERB-PART-VERB-NOUN,Noun-Action (Noun-Verb),✓,Starts with noun 'Customer' followed by verb 'wants'
-Id_79ad7e65-33b8-49e6-bf0f-4c31e6931230,End Event,Ticket booking completed,Others,Medium,NOUN-NOUN-VERB,Noun-Action (Noun-Verb),✗,Two nouns detected: 'Ticket' and 'booking'
+Id_c0ed47cf-f5a0-4068-ac39-3cbdeae1f8fa,Task,Visit website/app,Action-Noun,High,VERB-NOUN-SYM-NOUN,Action-Noun (Verb-Noun),Yes,Starts with verb 'Visit' followed by noun 'website'
+Id_390fa8e0-b08e-46a4-8b31-1fd0fe36b08b,Task,Login,Others,Low,NOUN,Action-Noun (Verb-Noun),No,Single noun: 'Login'
+Id_3939f7c7-7fa8-4c36-98b5-16f1d51a129d,Task,Signup,Action-Noun,Low,VERB,Action-Noun (Verb-Noun),Yes,Single verb: 'Signup' (implicit object)
+Id_660a37a4-f1cb-4b44-b3b9-532fdaa215a7,Task,Search for match,Others,Low,VERB-ADP-NOUN,Action-Noun (Verb-Noun),No,Unrecognized pattern: VERB-ADP-NOUN
+Id_51fad21f-c3ed-4ef7-983f-4822b4821735,Task,Display available matches and seating categories,Others,Low,VERB-ADJ-NOUN-CCONJ-VERB-NOUN,Action-Noun (Verb-Noun),No,Unrecognized pattern: VERB-ADJ-NOUN
+Id_76fdba41-73b5-4dfc-b7c0-0a13739d1759,Task,Select match and seat category,Others,Medium,ADJ-NOUN-CCONJ-NOUN-NOUN,Action-Noun (Verb-Noun),No,Adjective 'Select' followed by noun 'match'
+Id_d67b7073-8559-4b22-ac64-e28dd52d20b1,Task,Specify number of tickets,Action-Noun,High,VERB-NOUN-ADP-NOUN,Action-Noun (Verb-Noun),Yes,Starts with verb 'Specify' followed by noun 'number'
+Id_3fe66f77-bc5c-4182-80c1-322349f0ab3e,Task,Validate ticket quantity and purchase limits,Others,Medium,ADJ-NOUN-NOUN-CCONJ-NOUN-NOUN,Action-Noun (Verb-Noun),No,Adjective 'Validate' followed by noun 'ticket'
+Id_197e1ac3-39d0-424d-a229-942470a5000b,Task,Request quantity adjustment,Others,Medium,NOUN-NOUN-NOUN,Action-Noun (Verb-Noun),No,Two nouns detected: 'Request' and 'quantity'
+Id_9f2d0e5c-495e-4036-a3d3-5cefa6988001,Task,Choose payment method,Action-Noun,High,VERB-NOUN-NOUN,Action-Noun (Verb-Noun),Yes,Starts with verb 'Choose' followed by noun 'payment'
+Id_000c94d8-bdbc-40d8-ab03-9f5001fd2ec3,Task,Initiate Payment,Others,Low,PROPN-PROPN,Action-Noun (Verb-Noun),No,Unrecognized pattern: PROPN-PROPN
+Id_effa8116-87df-4719-833a-fe27c074ce9e,Task,Process payment via payment gateway,Others,Medium,NOUN-NOUN-ADP-NOUN-NOUN,Action-Noun (Verb-Noun),No,Two nouns detected: 'Process' and 'payment'
+Id_86ede1ff-1896-4b60-b35f-f10f98333435,Task,Notify payment failure and allow retry,Action-Noun,High,VERB-NOUN-NOUN-CCONJ-VERB-NOUN,Action-Noun (Verb-Noun),Yes,Starts with verb 'Notify' followed by noun 'payment'
+Id_47c1872e-be67-4b26-b9b9-707debd55ee0,Task,Confirm booking,Action-Noun,High,VERB-NOUN,Action-Noun (Verb-Noun),Yes,Starts with verb 'Confirm' followed by noun 'booking'
+Id_00f4b30d-ebb6-4210-8619-8da86ab535b7,Task,generate e-ticket,Action-Noun,High,VERB-NOUN-NOUN-NOUN,Action-Noun (Verb-Noun),Yes,Starts with verb 'generate' followed by noun 'e'
+Id_6c38e808-dafe-467c-afe8-3212c325a73d,Task,Send confirmation via email/SMS,Action-Noun,High,VERB-NOUN-ADP-NOUN-SYM-PROPN,Action-Noun (Verb-Noun),Yes,Starts with verb 'Send' followed by noun 'confirmation'
+Id_2dcc41a3-d37a-45c9-83b7-5932d33b959d,Task,Download/view e-ticket,Others,Low,PROPN-SYM-NOUN-NOUN-NOUN-NOUN,Action-Noun (Verb-Noun),No,Unrecognized pattern: PROPN-SYM-NOUN
+Id_f6b0c334-d2f5-4e6a-a8f0-c77a6a99e306,Task,Prompt to choose another option,Others,Low,ADJ-PART-VERB-DET-NOUN,Action-Noun (Verb-Noun),No,Unrecognized pattern: ADJ-PART-VERB
+Id_5dc6f247-392f-486c-8756-d9e7c7c736df,Start Event,Customer wants to book ticket,Noun-Action,High,NOUN-VERB-PART-VERB-NOUN,Noun-Action (Noun-Verb),Yes,Starts with noun 'Customer' followed by verb 'wants'
+Id_79ad7e65-33b8-49e6-bf0f-4c31e6931230,End Event,Ticket booking completed,Others,Medium,NOUN-NOUN-VERB,Noun-Action (Noun-Verb),No,Two nouns detected: 'Ticket' and 'booking'
